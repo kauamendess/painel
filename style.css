@@ -1,0 +1,113 @@
+/* Fundo geral */
+
+body{
+    background-color:#f4f6f9;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+/* Navbar */
+
+.navbar{
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+
+/* Cards */
+
+.card{
+    border:none;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 6px 16px rgba(0,0,0,0.2);
+}
+
+
+/* Botões */
+
+.btn{
+    border-radius:8px;
+}
+
+
+/* Carousel */
+
+.carousel img{
+    border-radius:10px;
+}
+
+
+/* Progress bar */
+
+.progress{
+    height:25px;
+    border-radius:10px;
+}
+
+
+/* Modal */
+
+.modal-content{
+    border-radius:12px;
+}
+
+
+/* Dropdown */
+
+.dropdown-menu{
+    border-radius:10px;
+}
+
+
+/* Offcanvas */
+
+.offcanvas{
+    background-color:#212529;
+    color:white;
+}
+
+.offcanvas .list-group-item{
+    background:transparent;
+    color:white;
+    border:none;
+}
+
+.offcanvas .list-group-item:hover{
+    background:#343a40;
+}
+
+
+/* Pagination */
+
+.pagination .page-link{
+    color:#0d6efd;
+    border-radius:6px;
+}
+
+
+/* Spinner */
+
+.spinner-border{
+    width:3rem;
+    height:3rem;
+}
+
+
+/* Toast */
+
+.toast{
+    border-radius:10px;
+}
+
+
+/* Collapse texto */
+
+.collapse p{
+    font-size:14px;
+    color:#555;
+}

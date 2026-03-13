@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Painel de Cursos</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+body{
+    padding-top:70px;
+}
+</style>
+
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarExample">
+
+<!-- NAVBAR -->
+<nav id="navbarExample" class="navbar navbar-dark bg-dark fixed-top navbar-expand-lg">
+<div class="container-fluid">
+
+<button class="btn btn-outline-light me-2" data-bs-toggle="offcanvas" data-bs-target="#menu">
+☰
+</button>
+
+<a class="navbar-brand">Painel de Cursos</a>
+
+<ul class="navbar-nav ms-auto">
+<li class="nav-item">
+<a class="nav-link" href="#home">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#cursos">Cursos</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#sobre">Sobre</a>
+</li>
+</ul>
+
+</div>
+</nav>
+
+<!-- OFFCANVAS -->
+<div class="offcanvas offcanvas-start" id="menu">
+<div class="offcanvas-header">
+<h5>Menu</h5>
+<button class="btn-close" data-bs-dismiss="offcanvas"></button>
+</div>
+
+<div class="offcanvas-body">
+
+<ul class="list-group">
+
+<li class="list-group-item">Dashboard</li>
+<li class="list-group-item">Cursos</li>
+<li class="list-group-item">Alunos</li>
+<li class="list-group-item">Configurações</li>
+
+</ul>
+
+</div>
+</div>
+
+<div class="container">
+
+<!-- ALERT -->
+<div class="alert alert-success alert-dismissible fade show">
+Sistema carregado com sucesso
+<button class="btn-close" data-bs-dismiss="alert"></button>
+</div>
+
+<!-- CAROUSEL -->
+<section id="home">
+
+<div id="carouselExample" class="carousel slide">
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="https://picsum.photos/1200/300?1" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="https://picsum.photos/1200/300?2" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="https://picsum.photos/1200/300?3" class="d-block w-100">
+</div>
+
+</div>
+
+<button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+</section>
+
+<hr>
+
+<section id="cursos">
+
+<div class="d-flex justify-content-between mb-3">
+
+<!-- BOTÃO MODAL -->
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalCurso">
+Adicionar Curso
+</button>
+
+<!-- DROPDOWN -->
+<div class="dropdown">
+
+<button class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">
+Filtrar
+</button>
+
+<ul class="dropdown-menu">
+<li><a class="dropdown-item">Programação</a></li>
+<li><a class="dropdown-item">Design</a></li>
+<li><a class="dropdown-item">Marketing</a></li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- PROGRESS BAR -->
+<div class="progress mb-4">
+
+<div class="progress-bar" style="width:60%">
+60% cursos cadastrados
+</div>
+
+</div>
+
+<!-- SPINNER -->
+<div class="text-center mb-4">
+
+<div class="spinner-border text-primary"></div>
+<p>Carregando cursos...</p>
+
+</div>
+
+<!-- GRID CARDS -->
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<div class="card-body">
+
+<h5 class="card-title">Curso de HTML</h5>
+
+<button class="btn btn-info"
+data-bs-toggle="collapse"
+data-bs-target="#curso1">
+Detalhes
+</button>
+
+<button class="btn btn-outline-secondary"
+data-bs-toggle="popover"
+data-bs-content="Curso básico de HTML">
+?
+</button>
+
+<div class="collapse mt-2" id="curso1">
+
+<p>
+Aprenda HTML do zero com projetos práticos.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<div class="card-body">
+
+<h5 class="card-title">Curso de CSS</h5>
+
+<button class="btn btn-info"
+data-bs-toggle="collapse"
+data-bs-target="#curso2">
+Detalhes
+</button>
+
+<div class="collapse mt-2" id="curso2">
+
+<p>
+Aprenda estilização completa com CSS moderno.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PAGINATION -->
+
+<nav class="mt-4">
+
+<ul class="pagination">
+
+<li class="page-item">
+<a class="page-link">1</a>
+</li>
+
+<li class="page-item">
+<a class="page-link">2</a>
+</li>
+
+<li class="page-item">
+<a class="page-link">3</a>
+</li>
+
+</ul>
+
+</nav>
+
+</section>
+
+<hr>
+
+<section id="sobre">
+
+<h2>Sobre o Sistema</h2>
+
+<p>
+Painel administrativo para gerenciamento de cursos.
+</p>
+
+</section>
+
+</div>
+
+<!-- MODAL FORM -->
+<div class="modal fade" id="modalCurso">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5>Novo Curso</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<form class="needs-validation" novalidate>
+
+<div class="form-floating mb-3">
+<input type="text" class="form-control" placeholder="Curso" required>
+<label>Nome do Curso</label>
+</div>
+
+<div class="input-group mb-3">
+
+<span class="input-group-text">Carga Horária</span>
+<input type="number" class="form-control">
+
+</div>
+
+<select class="form-select mb-3">
+
+<option>Categoria</option>
+<option>Programação</option>
+<option>Design</option>
+
+</select>
+
+<div class="form-check">
+
+<input class="form-check-input" type="checkbox">
+<label>Curso com certificado</label>
+
+</div>
+
+<label class="mt-3">Nível</label>
+
+<input type="range" class="form-range">
+
+<button class="btn btn-success mt-3" type="submit">
+Salvar Curso
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- TOAST -->
+
+<div class="position-fixed bottom-0 end-0 p-3">
+
+<div class="toast show">
+
+<div class="toast-header">
+
+<strong>Notificação</strong>
+
+<button class="btn-close" data-bs-dismiss="toast"></button>
+
+</div>
+
+<div class="toast-body">
+
+Curso salvo com sucesso!
+
+</div>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+// ATIVAR POPOVER
+var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'))
+popoverTriggerList.map(function (popoverTriggerEl) {
+return new bootstrap.Popover(popoverTriggerEl)
+})
+
+</script>
+
+</body>
+</html>
